@@ -1,0 +1,49 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body {
+    background: linear-gradient(45deg, #0f0c29, #302b63, #24243e);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.glass-container {
+    width: 100%;
+    max-width: 1000px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+}
+
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; color: white; }
+
+.search-box input {
+    background: rgba(11, 12, 11, 0.2);
+    border: none; padding: 10px 15px; border-radius: 30px; color: white; outline: none;
+}
+
+.input-section { display: flex; gap: 10px; margin-bottom: 30px; }
+.input-section input { flex: 2; padding: 12px; border-radius: 10px; border: none; }
+
+button {
+    background: #6366f1; color: white; border: none; padding: 0 25px;
+    border-radius: 10px; cursor: pointer; transition: 0.3s;
+}
+button:hover { background: #4f46e5; }
+
+.notice-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+
+.card {
+    background: rgba(255, 255, 255, 0.05); padding: 20px; border-radius: 15px;
+    border-top: 4px solid #6366f1; color: white; position: relative;
+}
+
+.card.Urgent { border-top-color: #ff4757; }
+.card.Event { border-top-color: #2ed573; }
+
+.card h4 { font-size: 0.8rem; opacity: 0.6; margin-bottom: 10px; }
+.del-btn { position: absolute; top: 10px; right: 10px; cursor: pointer; color: #ff4757; }

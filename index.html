@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Notice Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>Notice Board</h1>
+            <div class="search-box">
+                <input type="text" id="searchBar" placeholder="Search notices...">
+            </div>
+        </header>
+
+        <section class="input-section">
+            <input type="text" id="noticeInput" placeholder="Write an announcement...">
+            <select id="categoryInput">
+                <option value="General">General</option>
+                <option value="Urgent">Urgent</option>
+                <option value="Event">Event</option>
+            </select>
+            <button id="addBtn">Post Now</button>
+        </section>
+
+        <main id="noticeGrid" class="notice-grid">
+            <!-- Notices will be injected here by script.js -->
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
